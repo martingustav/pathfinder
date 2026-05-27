@@ -1,5 +1,7 @@
 # PathFinder
 
+![PathFinder program in action](docs/screenshots/program.png)
+
 A JavaFX application for creating, visualizing, and navigating graphs
 on a map interface.<br />
 
